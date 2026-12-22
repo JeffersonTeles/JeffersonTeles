@@ -77,4 +77,10 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JeffersonTeles&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/JeffersonTeles/JeffersonTeles/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=100&section=footer" width="100%" />
