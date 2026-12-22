@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Jefferson%20Teles&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20%26%20Automation&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Jefferson%20Teles&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Automation&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Engenheiro+de+Software+Full-Stack;Next.js+%7C+React+%7C+TypeScript+%7C+Python;Automa%C3%A7%C3%B5es%2C+QA+%26+CI%2FCD+com+GitHub+Actions" alt="Typing SVG" />
+</a>
 
 </div>
 
@@ -18,9 +22,9 @@
 
 ### Sobre mim
 
-Estudante de **Engenharia de Software (FAG)** focado em desenvolvimento **Full-Stack**, **QA/CI-CD** e **automações** para web e Linux.
+**Engenheiro de Software** formado pela **FAG** (aguardando colação de grau), focado em desenvolvimento **Full-Stack**, **QA/CI-CD** e **automações** para web e Linux.
 
-- Construindo aplicações com **Next.js**, **React**, **TypeScript**, **Vite** e **Supabase**
+- Construindo aplicações escaláveis com **Next.js**, **React**, **TypeScript**, **Vite** e **Supabase**
 - Desenvolvendo pipelines de visão computacional e ferramentas desktop com **Python**
 - Automatizando testes, linting e deploy contínuo com **GitHub Actions**
 
@@ -54,9 +58,23 @@ Estudante de **Engenharia de Software (FAG)** focado em desenvolvimento **Full-S
 
 ---
 
-### Estatísticas
+### Estatísticas & Atividade
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=JeffersonTeles&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeffersonTeles&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 </div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=JeffersonTeles&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JeffersonTeles&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=100&section=footer" width="100%" />
