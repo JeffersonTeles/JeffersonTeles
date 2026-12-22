@@ -52,9 +52,8 @@
 | :--- | :--- | :--- |
 | **[Portifolio-Jefferson](https://github.com/JeffersonTeles/Portifolio-Jefferson)** | Portfólio de Engenharia de Software, QA e automações com design system dark-first | `Next.js 15` `TypeScript` |
 | **[Casamento](https://github.com/JeffersonTeles/Casamento)** | Plataforma fullstack serverless: RSVP inteligente, presentes com Pix/Mercado Pago e painel RLS | `HTML/JS` `Supabase` |
-| **[AulaInovacoes](https://github.com/JeffersonTeles/AulaInovacoes)** | Detecção e classificação de objetos em vídeo com YOLOv8/OpenCV e interface React 19 | `Python` `React 19` `Vite` |
 | **[attack-shark-x11-configurator](https://github.com/JeffersonTeles/attack-shark-x11-configurator)** | Interface gráfica desktop para configuração completa do mouse Attack Shark X11 no Linux | `Python` `WebKit` `JS` |
-| **[DevOps](https://github.com/JeffersonTeles/DevOps)** | Esteira CI/CD automatizada com pytest, cobertura de código, Ruff e quality gate | `Python` `GitHub Actions` |
+| **[familia-do-lustro](https://github.com/JeffersonTeles/familia-do-lustro)** | Site institucional e catálogo interativo desenvolvido com HTML, CSS e JavaScript | `HTML` `CSS` `JavaScript` |
 
 ---
 
