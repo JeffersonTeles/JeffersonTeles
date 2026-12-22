@@ -16,6 +16,7 @@
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
   </a>
   <img src="https://img.shields.io/badge/Cascavel%2C%20PR-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Cascavel, PR" />
+  <img src="https://komarev.com/ghpvc/?username=JeffersonTeles&label=Visitas&color=1f6feb&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -58,6 +59,12 @@
 ---
 
 ### Estatísticas & Atividade
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=JeffersonTeles&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+</div>
+
+<br/>
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=JeffersonTeles&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
