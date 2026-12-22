@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jefferson Teles
+<img src="./banner.svg" alt="Jefferson Teles" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Engenheiro+de+Software+Full-Stack;Next.js+%7C+React+%7C+TypeScript+%7C+Python;Automa%C3%A7%C3%B5es%2C+QA+%26+CI%2FCD+com+GitHub+Actions" alt="Typing SVG" />
