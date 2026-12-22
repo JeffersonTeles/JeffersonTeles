@@ -61,12 +61,6 @@
 ### Estatísticas & Atividade
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JeffersonTeles&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-<div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=JeffersonTeles&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeffersonTeles&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 </div>
