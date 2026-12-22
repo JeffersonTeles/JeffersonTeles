@@ -12,7 +12,7 @@
   <a href="mailto:jeffersontelesdeoliveira@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/JeffersonTeles/Portifolio-Jefferson">
+  <a href="https://jeffersonteles.vercel.app/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
   </a>
   <img src="https://img.shields.io/badge/Cascavel%2C%20PR-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Cascavel, PR" />
